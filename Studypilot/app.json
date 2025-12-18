@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "StudyPilot",
+    "slug": "studypilot",
+    "scheme": "studypilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#050816"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.studypilot"
+    },
+    "android": {
+      "package": "com.yourcompany.studypilot",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#050816"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "@revenuecat/react-native-purchases-expo-plugin",
+        {
+          "ios": {
+            "entitlementsAppId": "studypilot-ios"
+          },
+          "android": {
+            "entitlementsAppId": "studypilot-android"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
+
+
+
